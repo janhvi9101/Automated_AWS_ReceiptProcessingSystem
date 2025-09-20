@@ -15,8 +15,9 @@ Amazon DynamoDB → Store extracted structured data
 Amazon SES (Simple Email Service) → Send email notifications
 
 
-## **Architecture Diagram**
-architecture-diagram.jpg
+## 📌 Architecture
+
+![AWS Receipt Processing Architecture](architecture-diagram.jpg)
 
 ## **Workflow Steps**
 1.The user uploads the receipt to Amazon S3.
